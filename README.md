@@ -1,4 +1,16 @@
 
+<p align="center">
+  <img src="./assets/github-banner.png"
+       alt="A creative mind with a logical side."
+       width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/headers/about-me.png"
+       alt="About me"
+       width="100%" />
+</p>
+
 # Hey there, I'm Nicole! 👋
 
 **From moving pixels to making things work.**
@@ -8,6 +20,12 @@
 - 🧠 I enjoy untangling logic and turning ideas into things people can actually use.
 - ✨ On a mission to build software that works beautifully — not just software that works.
 - 📖 Former book hater, surprisingly becoming a reader.
+
+<p align="center">
+  <img src="./assets/headers/projects.png"
+       alt="Featured Projects"
+       width="100%" />
+</p>
 
 
 ## 🚀 Featured Projects
@@ -50,7 +68,7 @@ A modular financial analytics platform combining market data visualization with 
 
 <a href="FOOD_REPO_URL">
     <img
-  src="./assets/overview.png"
+  src="./assets/food.png"
   width="100%"
   alt="BITE&GO Food Ordering Platform"
 />
@@ -75,6 +93,56 @@ An end-to-end food ordering platform connecting customers, kitchen staff, and ad
 </tr>
 </table>
 
+<p align="center">
+  <img src="./assets/headers/tech-stack.png"
+       alt="My Developer Toolkit"
+       width="100%" />
+</p>
+
+## 🛠️ My Developer Toolkit
+
+*Different tools for different problems.*
+
+### 💻 Languages
+
+`Java` `JavaScript` `Python` `SQL`
+
+### ⚙️ Backend Development
+
+`Spring Boot` `Spring Security` `Spring Data JPA`
+`Hibernate` `RESTful APIs` `JWT`
+
+### 🎨 Frontend Development
+
+`HTML5` `CSS3` `JavaScript`
+
+### 🗄️ Databases & Caching
+
+`PostgreSQL` `Redis`
+
+### 🔌 Integrations & AI
+
+`Stripe` `Ollama` `External APIs`
+
+### 🔧 Design & Development Tools
+
+`Git` `GitHub` `Figma`
+
+### 🧠 Engineering Foundations
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- RESTful API Design
+- Multi-service Architecture
+- Relational Database Design
+- Authentication & Authorization
+- Caching Strategies & Task Scheduling
+
+<p align="center">
+  <img src="./assets/headers/learning-journey.png"
+       alt="My learning-journey"
+       width="100%" />
+</p>
 
 ## 🔬 What's Cooking?
 
@@ -86,18 +154,33 @@ An end-to-end food ordering platform connecting customers, kitchen staff, and ad
 
 *Less tutorial hell, more building things that matter.*
 
+<p align="center">
+  <img src="./assets/headers/contact.png"
+       alt="Contact me"
+       width="100%" />
+</p>
 
-## 📊 Behind the Code
 
-*Progress over perfection. One commit at a time.*
+## ☕ Let's Talk!
+
+Have an interesting problem to solve, an idea to build,
+or just want to talk about design and code? I'd love to hear from you.
+
+**Open to software engineering opportunities.**
+
+[![Email](https://img.shields.io/badge/Get_in_touch-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicoldtsh@gmail.com)
+
+---
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nicoldtsh&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicoldtsh&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <i>Designed with empathy. Built with logic.</i>
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=nicoldtsh&theme=github-compact&hide_border=true" alt="Contribution Graph" />
+  <img src="./assets/headers/footer.png"
+       alt="Footer"
+       width="100%" />
 </p>
+
 
 
